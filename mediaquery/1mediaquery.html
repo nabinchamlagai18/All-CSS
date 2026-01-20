@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    p {
+         color: red;
+    }  
+    /* for mobile width0-500 */
+    @media (min-width: 0px) and (max-width: 500px)
+    {
+        p {
+            color: blue;
+        }  
+
+    }
+    /* for tablet width501-768 */
+    @media (min-width: 501px) and (max-width: 768px)
+    {
+        p {
+            color: green;
+        }  
+    }
+    /* for desktop width769+ */
+    @media (min-width: 769px)
+    {
+        p {
+            color: purple;
+        }  
+    }
+
+    </style>
+</head>
+<body>
+    <p> This paragraph</p>
+</body>
+</html>

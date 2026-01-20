@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .paraclass1 {
+            color: rgb(178, 228, 0);
+        }
+        .paraclass2 {
+            background-color: rgb(255, 0, 0);
+        }
+        /* 
+        we can give multiple classes to one element
+         down property has more specificity 
+         */
+         p#paraid.paraclass1.paraclass2 {
+            color: #c2c517;
+            background-color: #17c5c2;
+         }
+
+    </style>
+</head>
+<body>
+    <p class="paraclass1 paraclass2"> this is a paragraph</p>
+</body>
+</html>
